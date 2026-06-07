@@ -1,4 +1,4 @@
-module protos
+module github.com/odelshchwank/protos
 
 go 1.26.3
 
